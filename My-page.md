@@ -2,3 +2,5 @@
 <br/><br/>
 
 - [ ] You can customize your 'My Page'.
+- [ ] Display user information such as nickname, tier, follower count, and the number of posts per board.
+- [ ] Display recent posts, allowing direct navigation to the corresponding post.
