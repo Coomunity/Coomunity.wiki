@@ -13,4 +13,4 @@ ex)
 draw_connected_boxes(5, 'recursive_function.py', 123)
 ```
 - Factorial Function 
-<img width="350" alt="image" src="https://github.com/Coomunity/Coomunity/assets/120537857/a645490e-f71a-4007-8f61-84d1911ec7f2">
+<img width="500" alt="image" src="https://github.com/Coomunity/Coomunity/assets/120537857/a645490e-f71a-4007-8f61-84d1911ec7f2">
