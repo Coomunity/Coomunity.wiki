@@ -17,6 +17,10 @@
     </details>
 
 <h1> 🤷‍♂️ Getting Start </h1>
+  <ul>
+    <li> [[Getting Start|Getting-Start]] </li>
+  </ul>
+
 
 <h1> 🚀 API </h1>
   <details>
@@ -96,6 +100,6 @@
   
 
 <h1> 🧑‍💻 Member Information </h1>
-   <ul>
+  <ul>
     <li> [[Member Information|Member-Information]] </li>
   </ul>
