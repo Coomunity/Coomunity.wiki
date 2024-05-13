@@ -1,18 +1,17 @@
 <h1> Community </h1>
   <ul>
     <li> [[Overview|Overview]] </li>
-    <li> Motivation & Purpose </li>
-    <li> Expectation effectiveness </li>
-    <li> Overview </li>
+    <li> [[Motivation & Purpose|Motivation-&-Purpose]] </li>
+    <li> [[Expectation effectiveness|Expectation effectiveness]] </li>
   </ul>
     <details>
       <summary>
         Project Details
       </summary>
       <ul>
-        <li> Community board </li>
-        <li> My page </li>
-        <li> Code visualization & Get results </li>
+        <li> [[Community board|Community-board]] </li>
+        <li> [[My page|My-page]]</li>
+        <li> [[Code visualization & Get results|Code-visualization-&-Get-results]] </li>
       </ul>
     </details>
 
