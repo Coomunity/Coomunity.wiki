@@ -67,7 +67,7 @@
         </summary>
           <ul>
             <li> [[class_images|class_images]] </li>
-            <li> [[draw_diagram|class_images]] </li>
+            <li> [[draw_diagram|draw_diagram]] </li>
           </ul>
       </details>
       <details>
