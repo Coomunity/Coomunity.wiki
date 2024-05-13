@@ -1,4 +1,4 @@
-<h1> Community </h1>
+<h1> 📚 Community </h1>
   <ul>
     <li> [[Overview|Overview]] </li>
     <li> [[Motivation & Purpose|Motivation-&-Purpose]] </li>
@@ -16,9 +16,9 @@
       </ul>
     </details>
 
-<h1> Getting Start </h1>
+<h1> 🤷‍♂️ Getting Start </h1>
 
-<h1> API </h1>
+<h1> 🚀 API </h1>
   <details>
     <summary>
       Server
@@ -95,7 +95,7 @@
 
   
 
-<h1> Member Information </h1>
+<h1> 🧑‍💻 Member Information </h1>
    <ul>
     <li> [[Member Information|Member-Information]] </li>
   </ul>
