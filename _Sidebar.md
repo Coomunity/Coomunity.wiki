@@ -1,6 +1,6 @@
 <h1> Community </h1>
   <ul>
-    <li><a href ="https://github.com/Coomunity/Coomunity.wiki.git">Overview </a></li>
+    <li> [[Overview|Overview]] </li>
     <li> Motivation & Purpose </li>
     <li> Expectation effectiveness </li>
     <li> Overview </li>
