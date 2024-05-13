@@ -16,11 +16,9 @@ class_info = {
 "name": "Person",
 "instance_variables": {"name": "John Doe", "age": 30},
 "class_variable": "species",
-
-
-
-
 "line_num": 10
 }
 drawer.draw_diagram(class_info['name'], class_info['instance_variables'], class_info['class_variable'], class_info['line_num'])
 ```
+
+![class](https://github.com/Coomunity/Coomunity/assets/120537857/ba8a16af-8e23-4836-85ec-aaac12e5c2be)
