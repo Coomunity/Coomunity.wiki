@@ -1,0 +1,14 @@
+> Saves one or both arrays as images.
+
+**input**:
+
+- `num` **(integer)** : ****Number of dimensions in the array
+- `name`, `value`, `line_num` **(string, list, integer) :** name, value, associated line number of the array
+
+**return**: None<br>
+**ex)**
+
+```python
+one_array_image(1, 'Array1', [1, 2, 3, 4], 10)
+two_array_image(1, 'Array1', [1, 2, 3, 4], 0, 1, 2, 'Array2', [[1, 2], [3, 4]], 1, 0, 20)
+```
