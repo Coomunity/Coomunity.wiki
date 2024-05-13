@@ -96,3 +96,6 @@
   
 
 <h1> Member Information </h1>
+   <ul>
+    <li> [[Member Information|Member-Information]] </li>
+  </ul>
