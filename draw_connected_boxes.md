@@ -12,3 +12,5 @@ ex)
 ```python
 draw_connected_boxes(5, 'recursive_function.py', 123)
 ```
+
+![recursive](https://github.com/Coomunity/Coomunity/assets/120537857/a645490e-f71a-4007-8f61-84d1911ec7f2)
