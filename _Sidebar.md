@@ -3,6 +3,7 @@
     <li> [[Overview|Overview]] </li>
     <li> [[Motivation & Purpose|Motivation-&-Purpose]] </li>
     <li> [[Expectation effectiveness|Expectation effectiveness]] </li>
+    <li> [[Skill Stack|Skill-Stack]]</li>
   </ul>
     <details>
       <summary>
