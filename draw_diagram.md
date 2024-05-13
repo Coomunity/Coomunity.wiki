@@ -20,5 +20,5 @@ class_info = {
 }
 drawer.draw_diagram(class_info['name'], class_info['instance_variables'], class_info['class_variable'], class_info['line_num'])
 ```
-
-![class](https://github.com/Coomunity/Coomunity/assets/120537857/ba8a16af-8e23-4836-85ec-aaac12e5c2be)
+- Class Memory Diagram
+<img width="200" alt="image" src="https://github.com/Coomunity/Coomunity/assets/120537857/ba8a16af-8e23-4836-85ec-aaac12e5c2be">
