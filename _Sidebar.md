@@ -76,8 +76,8 @@
         </summary>
           <ul>
             <li> [[extract_recursive_functions|extract_recursive_functions]] </li>
-            <li> [[save_function_to_txt|save_function_to_txt]] </li>
-            <li> [[extract_fils|extract_fils]] </li>
+            <li> [[save_functions_to_txt|save_functions_to_txt]] </li>
+            <li> [[extract_files|extract_files]] </li>
           </ul>
       </details>
       <details>
