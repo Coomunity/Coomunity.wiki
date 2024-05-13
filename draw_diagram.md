@@ -18,7 +18,7 @@ class_info = {
 "class_variable": "species",
 
 
-![class](https://github.com/Coomunity/Coomunity/assets/120537857/ba8a16af-8e23-4836-85ec-aaac12e5c2be)
+
 
 "line_num": 10
 }
