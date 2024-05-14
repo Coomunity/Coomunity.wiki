@@ -16,9 +16,9 @@
       </ul>
     </details>
 
-<h1> 🤷‍♂️ Getting Start </h1>
+<h1> 🤷‍♂️ Getting Started </h1>
   <ul>
-    <li> [[Getting Start|Getting-Start]] </li>
+    <li> [[Getting Started|Getting-Started]] </li>
   </ul>
 
 
