@@ -44,7 +44,7 @@ class_info = {
 drawer.draw_diagram(class_info['name'], class_info['instance_variables'], class_info['class_variable'], class_info['line_num'])
 ```
 
-- Class Memory Diagram
+- ###Class Memory Diagram
 <div>
 <img src="https://github.com/Coomunity/Coomunity/assets/83932309/ec78571c-d462-40ea-8dee-a0fd5ef643d0"  width="50%" height="50%"/>
 </div>
