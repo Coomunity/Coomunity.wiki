@@ -71,7 +71,7 @@ ex)
 ```python
 draw_connected_boxes(5, 'recursive_function.py', 123)
 ```
-- Factorial Function
+- **Factorial Function**
 <div>
 <img width="500" alt="image" src="https://github.com/Coomunity/Coomunity/assets/83932309/2846e8e7-c761-46d3-ad79-e4ebbfdcc497">
 </div>
