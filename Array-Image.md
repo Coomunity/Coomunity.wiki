@@ -75,7 +75,7 @@ two_array_image(1, 'Array1', [1, 2, 3, 4], 0, 1, 2, 'Array2', [[1, 2], [3, 4]], 
 ```
 (1) Single Array &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (2) Moving data between two arrays
 <div>
-<img width="107" alt="image" src="https://github.com/Coomunity/Coomunity/assets/83932309/57ff90ae-8567-4763-92c7-0b6790aaf8d9">
+<img width="107" alt="image" src="https://github.com/Coomunity/Coomunity/assets/83932309/57ff90ae-8567-4763-92c7-0b6790aaf8d9"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img width="287" alt="image" src="https://github.com/Coomunity/Coomunity/assets/83932309/61f7169c-bc55-4cb2-a3aa-0dc11d7c4e39">
 </div>
 
