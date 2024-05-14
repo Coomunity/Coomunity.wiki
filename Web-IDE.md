@@ -6,6 +6,5 @@
 **End point** : ‘/ide’<br>
 **Parameters** : Json[‘input’] (`python code`)<br>
 **Response** : Execution result of Python code<br>
-
 **ex)**<br>
 ![webIDE](https://github.com/Coomunity/Coomunity/assets/83932309/2619f695-ad75-4a2c-af89-aec4ca35462c)
