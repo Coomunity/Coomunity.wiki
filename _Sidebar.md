@@ -42,7 +42,7 @@
         <li> [[Array Image|Array Image]] </li>
         <li> [[Class Image|Class Image]] </li>
         <li> [[File Extract For Recursive Function Image|File Extract For Recursive Function Image]] </li>
-        <li> [[Recursive Function Image|Class Image]] </li>
+        <li> [[Recursive Function Image|Recursive Function Image]] </li>
       </ul>
   </details>
 
