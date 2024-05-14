@@ -73,6 +73,12 @@ save_table_as_image(df, Path('table_image.png'))
 one_array_image(1, 'Array1', [1, 2, 3, 4], 10)
 two_array_image(1, 'Array1', [1, 2, 3, 4], 0, 1, 2, 'Array2', [[1, 2], [3, 4]], 1, 0, 20)
 ```
-![array_img1](https://github.com/Coomunity/Coomunity/assets/83932309/57ff90ae-8567-4763-92c7-0b6790aaf8d9)
-  ![array_img2](https://github.com/Coomunity/Coomunity/assets/83932309/61f7169c-bc55-4cb2-a3aa-0dc11d7c4e39)
+(1) Single Array
+<div>
+<img width="287" alt="image" src="https://github.com/Coomunity/Coomunity/assets/83932309/57ff90ae-8567-4763-92c7-0b6790aaf8d9">
+</div>
+(2) Moving data between two arrays
+<div>
+<img width="287" alt="image" src="https://github.com/Coomunity/Coomunity/assets/83932309/61f7169c-bc55-4cb2-a3aa-0dc11d7c4e39">
+</div>
 
