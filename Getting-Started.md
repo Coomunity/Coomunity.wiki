@@ -39,6 +39,8 @@ For instance, `the save_table_as_image()` function saves the given dataframe as 
 For instance, `Image.new ('RGB', (image_width, image_height), color='white')` creates an RGB image with a white background
 - astor (0.8.1): A library for converting Python abstract syntax trees (AST) to source code and vice versa.<br/>
 For instance, `astor.to _source()` function is used to convert the extracted recursive function to the form of source code.
+- dataframe_image (0.1.11): A library for rendering pandas DataFrames as images in Jupyter Notebooks, enhancing visual representation of data.<br/>
+For instance, `one_array_image()` and `two_array_image()` functions are responsible for storing a given data frame as an image.
 
 <br/>
 
