@@ -37,6 +37,8 @@ pip install asyncio
 For instance, `the save_table_as_image()` function saves the given dataframe as an image.
 - pillow (9.5.0): A Python Imaging Library (PIL) fork for opening, manipulating, and saving various image file formats.<br/>
 For instance, `Image.new ('RGB', (image_width, image_height), color='white')` creates an RGB image with a white background
+- astor (0.8.1): A library for converting Python abstract syntax trees (AST) to source code and vice versa.<br/>
+For instance, `astor.to _source()` function is used to convert the extracted recursive function to the form of source code.
 
 <br/>
 
