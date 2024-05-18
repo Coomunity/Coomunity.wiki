@@ -19,7 +19,6 @@ npm i -S react-native-kakao-login
 ```
 
 ```
-pip install numpy
 pip install pandas
 pip install pillow
 pip install astor
@@ -31,7 +30,14 @@ pip install asyncio
 ```
 
 <br/>
+3. Library Version & Description
 
+- pandas (1.3.5): A data manipulation library that facilitates easy handling of structured data through DataFrame and Series data structures and functions.
+```
+For instance, `the save_table_as_image()` function saves the given dataframe as an image.
+```
+
+<br/>
 - At ```cd backend ```
 ```
 npm install axios
