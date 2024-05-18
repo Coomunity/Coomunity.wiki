@@ -46,7 +46,9 @@
       </ul>
   </details>
 
-  
+  <ul>
+    <li> [[Python Tutor|Python-Tutor]] </li>
+  </ul>
 
 <h1> 🧑‍💻 Member Information </h1>
   <ul>
