@@ -31,10 +31,12 @@ pip install asyncio
 
 <br/>
 3. Library Version & Description
-
+<br/>
 
 - pandas (1.3.5): A data manipulation library that facilitates easy handling of structured data through DataFrame and Series data structures and functions.<br/>
 For instance, `the save_table_as_image()` function saves the given dataframe as an image.
+- pillow (9.5.0): A Python Imaging Library (PIL) fork for opening, manipulating, and saving various image file formats.<br/>
+For instance, `Image.new ('RGB', (image_width, image_height), color='white')` creates an RGB image with a white background
 
 
 <br/>
