@@ -43,6 +43,12 @@ For instance, `astor.to _source()` function is used to convert the extracted rec
 For instance, `one_array_image()` and `two_array_image()` functions are responsible for storing a given data frame as an image.
 - re (included with Python 3.7.4): Python's library for string pattern matching and searching using regular expressions.<br/>
 For instance, `re.search()` function is used to extract the name of the recursive function. Use the regular expression to extract the name of the function from the function definition.
+- ast (included with Python 3.7.4): Python's library for parsing and analyzing Python code as abstract syntax trees.<br/>
+For instance, it is used to extract a recursive function by analyzing the code, parsing the code using the 'ast.parse()' function, and analyzing the structure of the code using the generated AST.
+- os (included with Python 3.7.4): Python's library for interacting with the operating system, providing functions for file and directory manipulation, environment variables access, and process management.<br/>
+For instance, Use the `os.listdir(directory)` function to get a list of files within the specified directory, which lists all files and subdirectories in the specified directory.
+- asyncio (included with Python 3.7.4): Python's library for supporting asynchronous I/O operations, enabling concurrency and high-performance server and network programming.<br/>
+For instance, use the `asyncio.create_task()` function to create an asynchronous task, which executes a given asynchronous function and returns a task object that represents that task.
 
 <br/>
 
