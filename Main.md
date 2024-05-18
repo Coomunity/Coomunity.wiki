@@ -1,4 +1,4 @@
-## 1.[CodeImage.py](http://codeimage.py/)
+## [CodeImage.py](http://codeimage.py/)
 
 ### **extract_files_async**
 
@@ -138,7 +138,7 @@ arrays_1d, arrays_2d, class_vars, lines_1d, lines_2d, assignments, lines_assignm
 ```
 
 
-##  **2.array_image.py**
+##  **array_image.py**
 
 ### draw_arrowed_line
 
