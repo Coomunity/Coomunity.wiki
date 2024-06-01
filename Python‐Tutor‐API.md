@@ -1,4 +1,4 @@
-# <a id="main"></a>✔️ Main
+# <a id="main">✔️ Main</a>
 
 ## 📁 CodeImage.py
 
@@ -142,7 +142,7 @@ arrays_1d, arrays_2d, class_vars, lines_1d, lines_2d, assignments, lines_assignm
 
 <br>
 
-# <a id="array-image"></a>✔ Array Image
+# <a id="array-image">✔ Array Image</a>
 
 ## 📁 array_image.py
 
@@ -228,7 +228,7 @@ two_array_image(1, 'Array1', [1, 2, 3, 4], 0, 1, 2, 'Array2', [[1, 2], [3, 4]], 
 
 <br>
 
-# <a id="class-image"></a>✔ Class Image
+# <a id="class-image">✔ Class Image</a>
 ## 📁 class_image.py
 
 ### class_images
@@ -282,7 +282,7 @@ drawer.draw_diagram(class_info['name'], class_info['instance_variables'], class_
 
 <br>
 
-# <a id="file-extract-for-recursive-function-image"></a>✔ File Extract For Recursive Function Image
+# <a id="file-extract-for-recursive-function-image">✔ File Extract For Recursive Function Image</a>
 ## 📁 file_extract.py
 
 ### extract_recursive_functions
@@ -335,7 +335,7 @@ extract_files('path_to_python_file.py')
 
 <br>
 
-# <a id="recursive-function-image"></a>✔ Recursive Function Image
+# <a id="recursive-function-image">✔ Recursive Function Image</a>
 ## 📁 recursive_function.py
 
 ### adjust_text_to_fit_box
