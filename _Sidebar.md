@@ -21,34 +21,20 @@
     <li> [[Getting Started|Getting-Started]] </li>
   </ul>
 
-
 <h1> 🚀 API </h1>
-  <details>
-    <summary>
-      <b>Server</b>
-    </summary>
-    <ul>
-      <li> [[Web IDE|Web-IDE]] </li>
-      <li> [[Chat GPT prompt|Chat GPT prompt]] </li>
-    </ul>
-  </details>
+<b>[[Server|Server API]]</b>
 
-  <details>
-    <summary>
-      <b>Python Tutor</b>
-    </summary>
-      <ul>
-        <li> [[Main|Main]] </li>
-        <li> [[Array Image|Array Image]] </li>
-        <li> [[Class Image|Class Image]] </li>
-        <li> [[File Extract For Recursive Function Image|File Extract For Recursive Function Image]] </li>
-        <li> [[Recursive Function Image|Recursive Function Image]] </li>
-      </ul>
-  </details>
+* <a href="/Server API#web-ide">Web IDE</a>
+* <a href="/Server API#chat-gpt-prompt">Chat GPT prompt</a>
 
-  <ul>
-    <li> [[Python Tutor|Python-Tutor]] </li>
-  </ul>
+<br>
+
+<b>[[Python Tutor|Python Tutor API]]</b>
+* <a href="/Python Tutor API#main">Main</a>
+* <a href="/Python Tutor API#array-image">Array Image</a>
+* <a href="/Python Tutor API#class-image">Class Image</a>
+* <a href="/Python Tutor API#file-extract-for-recursive-function-image">File Extract For Recursive Function Image</a>
+* <a href="/Python Tutor API#recursive-function-image">Recursive Function Image</a>
 
 <h1> 🧑‍💻 Member Information </h1>
   <ul>
