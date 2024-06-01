@@ -1,4 +1,4 @@
-# [✔️ Main](/wiki/Python-Tutor-API/main)
+# ✔️ Main
 
 ## 📁 CodeImage.py
 
