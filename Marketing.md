@@ -1,7 +1,5 @@
 # Coommunity for Developers
 
-<img width="500" alt="image" src="https://github.com/Coomunity/Coomunity/assets/30928301/2bf0aff9-0b79-40b3-86fa-47b17eb71346">
-
 
 As the domestic software industry grows, the proportion of the population learning coding professionally, such as in academies and universities, is increasing. However, not all learn professional software as they do in college classes. The graph next shows the percentage of developers in foreign companies by educational background, and it can be seen that 25.5% are not software majors. In fact, in the case of Korea, there are cases where software is encountered through national programs such as state funding rather than professional classes, and in the case of this program, it is often finished by simply memorizing grammar and instructions because learning must be completed within a short period of time. Will this actually help you become a developer? If so, how can I easily study the deeper content of the code I created? Community was created to answer this question. 
 
