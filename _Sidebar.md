@@ -31,11 +31,11 @@
 <br>
 <b>[[Python Tutor|Python‐Tutor‐API]]</b>
 <ul>
-    <li><a href="/wiki/Python-Tutor-API#main">Main</a></li>
-    <li><a href="/wiki/Python-Tutor-API#array-image">Array Image</a></li>
-    <li><a href="/wiki/Python-Tutor-API#class-image">Class Image</a></li>
-    <li><a href="/wiki/Python-Tutor-API#file-extract-for-recursive-function-image">File Extract For Recursive Function Image</a></li>
-    <li><a href="/wiki/Python-Tutor-API#recursive-function-image">Recursive Function Image</a></li>
+    <li>[[Main|Main]]</li>
+    <li>[[Array Image|Array Image]]</li>
+    <li>[[Class Image|Class Image]]</li>
+    <li>[[File Extract For Recursive Function Image|File Extract For Recursive Function Image]]</li>
+    <li>[[Recursive Function Image|Recursive Function Image]]</a></li>
 </ul>
 
 <h1> 🧑‍💻 Member Information </h1>
