@@ -1,4 +1,4 @@
-## [CodeImage.py](http://codeimage.py/)
+## 📁 CodeImage.py
 
 ### **extract_files_async**
 
@@ -137,8 +137,10 @@ transfer_data_2d, transfer_lines_2d = array_value_array_2d('data/example.txt')
 arrays_1d, arrays_2d, class_vars, lines_1d, lines_2d, assignments, lines_assignments = extract_arrays_and_classes('data/example.txt')
 ```
 
-## 
-##  **array_image.py**
+
+<br>
+
+##  📁 array_image.py
 
 ### draw_arrowed_line
 
@@ -220,8 +222,9 @@ two_array_image(1, 'Array1', [1, 2, 3, 4], 0, 1, 2, 'Array2', [[1, 2], [3, 4]], 
 </div>
 
 
-## 
-## class_image.py
+<br>
+
+## 📁 class_image.py
 
 ### class_images
 
@@ -272,8 +275,9 @@ drawer.draw_diagram(class_info['name'], class_info['instance_variables'], class_
 <img src="https://github.com/Coomunity/Coomunity/assets/83932309/ec78571c-d462-40ea-8dee-a0fd5ef643d0"  width="50%" height="50%"/>
 </div>
 
-## 
-## file_extract.py
+<br>
+
+## 📁 file_extract.py
 
 ### extract_recursive_functions
 
@@ -323,8 +327,9 @@ save_functions_to_txt(found_funcs, 'output_directory/recursive_functions.txt')
 extract_files('path_to_python_file.py')
 ```
 
-## 
-## **recursive_function.py**
+<br>
+
+## 📁 recursive_function.py
 
 ### adjust_text_to_fit_box
 
