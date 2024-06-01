@@ -24,8 +24,8 @@
 <h1> 🚀 API </h1>
 <b>[[Server|Server API]]</b>
 <ul>
-    <li><a href="/wiki/Server-API#web-ide">Web IDE</a></li>
-    <li><a href="/wiki/Server-API#chat-gpt-prompt">Chat GPT prompt</a></li>
+    <li>[[Web IDE|Server API_Web IDE]]</li>
+    <li>[[Chat GPT prompt|Server API_Chat GPT prompt]]</li>
 </ul>
 
 <br>
