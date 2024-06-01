@@ -29,12 +29,12 @@
 
 <br>
 
-<b>[[Python Tutor|Python Tutor API]]</b>
-* <a href="/Python Tutor API/main">Main</a>
-* <a href="/Python Tutor API#array-image">Array Image</a>
-* <a href="/Python Tutor API#class-image">Class Image</a>
-* <a href="/Python Tutor API#file-extract-for-recursive-function-image">File Extract For Recursive Function Image</a>
-* <a href="/Python Tutor API#recursive-function-image">Recursive Function Image</a>
+<b>[[Python Tutor|Python-Tutor-API]]</b>
+* <a href="/Python-Tutor-API#main">Main</a>
+* <a href="/Python-Tutor-API#array-image">Array Image</a>
+* <a href="/Python-Tutor-API#class-image">Class Image</a>
+* <a href="/Python-Tutor-API#file-extract-for-recursive-function-image">File Extract For Recursive Function Image</a>
+* <a href="/Python-Tutor-API#recursive-function-image">Recursive Function Image</a>
 
 <h1> 🧑‍💻 Member Information </h1>
   <ul>
