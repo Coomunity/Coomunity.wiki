@@ -23,7 +23,7 @@
 
 <h1> 📰 Marketing </h1>
 <ul>
-  <li> [[Marketing strategy|Marketing strategy]]
+  <li> [[Marketing strategy|Marketing]]
 </ul>
 
 <h1> 🚀 API </h1>
