@@ -31,7 +31,7 @@
 <br>
 <b>[[Python Tutor|Python Tutor API]]</b>
 <ul>
-    <li>[[Main|Main]]</li>
+    <li>[[Main|Python Tutor_Main]]</li>
     <li>[[Array Image|Python Tutor_Array Image]]</li>
     <li>[[Class Image|Python Tutor_Class Image]]</li>
     <li>[[File Extract For Recursive Function Image|Python Tutor_File Extract For Recursive Function Image]]</li>
