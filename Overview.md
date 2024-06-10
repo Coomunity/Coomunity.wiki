@@ -1,5 +1,4 @@
 <div align=center>
-![logo](https://github.com/Coomunity/Coomunity/assets/113963153/3b42a344-9501-4e23-af2c-730c0353c85f)
 
 </div>
 
