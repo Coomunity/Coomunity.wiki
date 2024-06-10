@@ -1,5 +1,6 @@
 <div align=center>
-<img width="287" alt="image" src="https://github.com/Coomunity/GraduationProject_Coomunity/assets/113963153/a411f8b3-0871-437a-a44f-c34e0d0f562a">
+![logo](https://github.com/Coomunity/Coomunity/assets/113963153/3b42a344-9501-4e23-af2c-730c0353c85f)
+
 </div>
 
 <h2>Overview</h2>
