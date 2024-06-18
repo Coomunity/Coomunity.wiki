@@ -1,16 +1,18 @@
-# Coommunity for Developers
+# 🌐 Coommunity for Developers
 
 
 As the domestic software industry grows, the proportion of the population learning coding professionally, such as in academies and universities, is increasing. However, not all learn professional software as they do in college classes. The graph next shows the percentage of developers in foreign companies by educational background, and it can be seen that 25.5% are not software majors. In fact, in the case of Korea, there are cases where software is encountered through national programs such as state funding rather than professional classes, and in the case of this program, it is often finished by simply memorizing grammar and instructions because learning must be completed within a short period of time. Will this actually help you become a developer? If so, how can I easily study the deeper content of the code I created? Community was created to answer this question. 
 
 Community is a community site that automatically provides annotations to users' codes, visualizes variable structures, provides easier understanding, and allows you to share these codes with others.
+<br><br>
 
-## Product Overview
+## 📝 Product Overview
 
 ### Features and Characteristics
 - **Automatic Annotation**: When users write code, it automatically annotates it and visualizes and displays variable structures.
 - **Usefulness**: A useful tool for everyone from novice developers to professionals. It helps you understand and manage your code easily.
 - **User Experience**: Intuitive UI/UX design, easy code writing and annotating, support for multiple programming languages.
+
 
 ### Pricing
 - **Free Trial**: Free experience with basic features.
@@ -27,8 +29,9 @@ Community is a community site that automatically provides annotations to users' 
 - **Content Marketing**: Blog posts, tutorial videos, user reviews, and success stories.
 - **Events**: Webinars, online workshops, hackathon participation and sponsorship.
 - **SEO**: Top exposure of related keywords through search engine optimization (SEO).
+<br><br>
 
-## Solution
+## ❗ Solution
 
 ### Product Description
 - **Automate Annotation**: It provides an automatic annotation function when a user writes a code, which can increase the readability of the code and increase the understanding of the code when collaborating.
@@ -37,8 +40,9 @@ Community is a community site that automatically provides annotations to users' 
 ### Marketing Message
 - **Key Features**: "Automatically annotate code and visualize variable structures to help you understand code."
 - **Troubleshooting**: "Shortening code review time, eliminating the hassle of annotating, and improving code comprehension."
+<br><br>
 
-## Accessibility
+## :accessibility: Accessibility
 
 ### Approaches
 - **Website**: A web-based platform accessible anywhere.
@@ -47,8 +51,9 @@ Community is a community site that automatically provides annotations to users' 
 ### Marketing Message
 - **Ease of Use**: "Websites and mobile apps that can be accessed anytime, anywhere."
 - **Easy Sign-Up**: "Easy and quick sign-up process, ready to go."
+<br><br>
 
-## Value
+## 👍 Value
 
 ### Value Offered
 - **Save Time**: Save time on annotating and understanding code.
@@ -58,8 +63,9 @@ Community is a community site that automatically provides annotations to users' 
 ### Marketing Message
 - **Efficiency**: "Save time to understand the code."
 - **Affordability**: "Start with a free experience and a reasonable price."
+<br><br>
 
-## Education
+## 📚 Education
 
 ### Educational Materials
 - **Blogging and Tutorials**: Offering periodic blog posts and tutorial videos.
@@ -69,8 +75,9 @@ Community is a community site that automatically provides annotations to users' 
 ### Marketing Message
 - **Educational Content**: "Easy to learn with a variety of tutorials and blog posts."
 - **Support Community**: "Work with other users in the forum to fix the problem."
+<br><br>
 
-## STP (Segmentation, Targeting, Positioning)
+## 🔖 STP (Segmentation, Targeting, Positioning)
 
 ### Segmentation
 
@@ -107,8 +114,9 @@ Community is a community site that automatically provides annotations to users' 
 - **Beginner Developers**: "New to coding? Start easy with auto-annotations and visualization tools!"
 - **Intermediate Developer**: "Maximize project efficiency! Boost team collaboration with annotation automation and variable visualization."
 - **Educator**: "Meet the best teaching tools to help students better understand and practice coding."
+<br><br>
 
-## SWOT Analysis
+## ℹ️ SWOT Analysis
 
 ### Strengths
 - **Annotation Automation**: The ability to automatically annotate code when users write it significantly improves code readability.
